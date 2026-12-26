@@ -14,10 +14,20 @@ h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); }
 
 ol {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
   padding: 0;
   list-style: none;
+}
+
+@media (min-width: 620px) {
+  ol { grid-template-columns: repeat(2, 1fr); }
+  ol li:last-child { grid-column: 1 / -1; }
+}
+
+@media (min-width: 920px) {
+  ol { grid-template-columns: repeat(3, 1fr); }
+  ol li:last-child { grid-column: auto; }
 }
 
 .stage {

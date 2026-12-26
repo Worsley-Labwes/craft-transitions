@@ -4,7 +4,7 @@ export default function App() {
   return (
     <main>
       <h1>Craft transitions</h1>
-      <p>{demos.length} of 20 built</p>
+      <p>20 transitions and 1 bonus</p>
       <ol>
         {demos.map(({ name, Demo }, i) => (
           <li key={name}>
