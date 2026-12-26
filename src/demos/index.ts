@@ -16,6 +16,7 @@ import ShimmerText from "./ShimmerText";
 import OrganicShimmer from "./OrganicShimmer";
 import DropdownMorph from "./DropdownMorph";
 import Toast from "./Toast";
+import LikeButton from "./LikeButton";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -35,4 +36,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Organic shimmer", Demo: OrganicShimmer },
   { name: "Dropdown menu morph", Demo: DropdownMorph },
   { name: "Toast open/close", Demo: Toast },
+  { name: "Like button", Demo: LikeButton },
 ];
