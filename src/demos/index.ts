@@ -8,6 +8,7 @@ import IconSwap from "./IconSwap";
 import SuccessCheck from "./SuccessCheck";
 import AvatarGroup from "./AvatarGroup";
 import CardStack from "./CardStack";
+import ErrorShake from "./ErrorShake";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -19,4 +20,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Success check", Demo: SuccessCheck },
   { name: "Avatar group hover", Demo: AvatarGroup },
   { name: "Card stack hover", Demo: CardStack },
+  { name: "Error state shake", Demo: ErrorShake },
 ];
