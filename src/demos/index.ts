@@ -5,6 +5,7 @@ import TextSwap from "./TextSwap";
 import Confetti from "./Confetti";
 import GooeyPlus from "./GooeyPlus";
 import IconSwap from "./IconSwap";
+import SuccessCheck from "./SuccessCheck";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -13,4 +14,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Confetti burst", Demo: Confetti },
   { name: "Gooey plus reveal", Demo: GooeyPlus },
   { name: "Icon swap", Demo: IconSwap },
+  { name: "Success check", Demo: SuccessCheck },
 ];
