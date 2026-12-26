@@ -1,0 +1,24 @@
+.shimmer {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  /* grey text with a dark band that sweeps across the letters */
+  background: linear-gradient(100deg, #8b93a7 40%, #151a2d 50%, #8b93a7 60%) 0 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer-sweep 2s linear infinite;
+}
+
+@keyframes shimmer-sweep {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer {
+    animation: none;
+    background: none;
+    color: #151a2d;
+  }
+}

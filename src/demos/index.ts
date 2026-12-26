@@ -12,6 +12,7 @@ import ErrorShake from "./ErrorShake";
 import InputDissolve from "./InputDissolve";
 import SkeletonReveal from "./SkeletonReveal";
 import TextReveal from "./TextReveal";
+import ShimmerText from "./ShimmerText";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -27,4 +28,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Input clear with dissolve", Demo: InputDissolve },
   { name: "Skeleton loader and reveal", Demo: SkeletonReveal },
   { name: "Text reveal", Demo: TextReveal },
+  { name: "Shimmer text", Demo: ShimmerText },
 ];
