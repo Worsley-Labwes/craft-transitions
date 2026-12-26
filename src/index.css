@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap");
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  background: #e9ecf2;
+  color: #151a2d;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); }
+
+ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.stage {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  background: #fff;
+  border: 1px solid #cfd4e2;
+  border-radius: 8px;
+}
+
+h2 { font-size: 1rem; }
