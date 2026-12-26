@@ -14,6 +14,7 @@ import SkeletonReveal from "./SkeletonReveal";
 import TextReveal from "./TextReveal";
 import ShimmerText from "./ShimmerText";
 import OrganicShimmer from "./OrganicShimmer";
+import DropdownMorph from "./DropdownMorph";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -31,4 +32,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Text reveal", Demo: TextReveal },
   { name: "Shimmer text", Demo: ShimmerText },
   { name: "Organic shimmer", Demo: OrganicShimmer },
+  { name: "Dropdown menu morph", Demo: DropdownMorph },
 ];
