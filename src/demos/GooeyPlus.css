@@ -1,0 +1,46 @@
+.goo {
+  position: relative;
+  width: 220px;
+  height: 160px;
+}
+
+.goo-blobs {
+  position: absolute;
+  inset: 0;
+  filter: url("#goo-filter");
+}
+
+.goo-dot {
+  position: absolute;
+  left: calc(50% - 26px);
+  bottom: 12px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #2b3fd6;
+}
+
+.goo-item { transition: transform 500ms cubic-bezier(0.34, 1.4, 0.64, 1); }
+.goo[data-open="true"] .goo-item { transform: translate(var(--x), var(--y)); }
+
+.goo-icon {
+  display: grid;
+  place-items: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.goo-item.goo-icon { opacity: 0; transition: transform 500ms cubic-bezier(0.34, 1.4, 0.64, 1), opacity 200ms; }
+.goo[data-open="true"] .goo-item.goo-icon { opacity: 1; }
+.goo-item.goo-icon:disabled { pointer-events: none; }
+
+.goo-plus span { font-size: 2rem; line-height: 1; transition: transform 300ms; }
+.goo[data-open="true"] .goo-plus span { transform: rotate(45deg); }
+
+@media (prefers-reduced-motion: reduce) {
+  .goo-item, .goo-item.goo-icon, .goo-plus span { transition: none; }
+}
