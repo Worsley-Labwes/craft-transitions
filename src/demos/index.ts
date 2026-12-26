@@ -2,9 +2,11 @@ import type { ComponentType } from "react";
 import Tilt3D from "./Tilt3D";
 import NumberPop from "./NumberPop";
 import TextSwap from "./TextSwap";
+import Confetti from "./Confetti";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
   { name: "Number pop-in", Demo: NumberPop },
   { name: "Text state swaps", Demo: TextSwap },
+  { name: "Confetti burst", Demo: Confetti },
 ];
