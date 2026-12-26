@@ -18,6 +18,7 @@ import DropdownMorph from "./DropdownMorph";
 import Toast from "./Toast";
 import LikeButton from "./LikeButton";
 import LearnMore from "./LearnMore";
+import CheckboxCheck from "./CheckboxCheck";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -39,4 +40,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Toast open/close", Demo: Toast },
   { name: "Like button", Demo: LikeButton },
   { name: "Learn more hover", Demo: LearnMore },
+  { name: "Checkbox check", Demo: CheckboxCheck },
 ];
