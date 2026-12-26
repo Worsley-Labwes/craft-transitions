@@ -9,6 +9,7 @@ import SuccessCheck from "./SuccessCheck";
 import AvatarGroup from "./AvatarGroup";
 import CardStack from "./CardStack";
 import ErrorShake from "./ErrorShake";
+import InputDissolve from "./InputDissolve";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -21,4 +22,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Avatar group hover", Demo: AvatarGroup },
   { name: "Card stack hover", Demo: CardStack },
   { name: "Error state shake", Demo: ErrorShake },
+  { name: "Input clear with dissolve", Demo: InputDissolve },
 ];
