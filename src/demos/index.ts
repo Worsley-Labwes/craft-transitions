@@ -7,6 +7,7 @@ import GooeyPlus from "./GooeyPlus";
 import IconSwap from "./IconSwap";
 import SuccessCheck from "./SuccessCheck";
 import AvatarGroup from "./AvatarGroup";
+import CardStack from "./CardStack";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -17,4 +18,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Icon swap", Demo: IconSwap },
   { name: "Success check", Demo: SuccessCheck },
   { name: "Avatar group hover", Demo: AvatarGroup },
+  { name: "Card stack hover", Demo: CardStack },
 ];

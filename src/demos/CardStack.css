@@ -1,0 +1,50 @@
+.stack {
+  position: relative;
+  width: 180px;
+  height: 150px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.stack-card {
+  position: absolute;
+  left: 10px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 160px;
+  height: 105px;
+  padding: 14px;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  color: #fff;
+  text-align: left;
+  transform-origin: 50% 120%;
+  transition: transform 450ms cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+/* resting pile: back cards peek out above */
+.stack-card:nth-child(1) { transform: translateY(-20px) scale(0.88); }
+.stack-card:nth-child(2) { transform: translateY(-10px) scale(0.94); }
+
+/* fanned out: keyboard focus, tap, or mouse hover */
+.stack[data-open="true"] .stack-card:nth-child(1),
+.stack:focus-visible .stack-card:nth-child(1) { transform: translate(-30px, -30px) rotate(-10deg); }
+.stack[data-open="true"] .stack-card:nth-child(2),
+.stack:focus-visible .stack-card:nth-child(2) { transform: translateY(-40px); }
+.stack[data-open="true"] .stack-card:nth-child(3),
+.stack:focus-visible .stack-card:nth-child(3) { transform: translate(30px, -6px) rotate(8deg); }
+
+@media (hover: hover) {
+  .stack:hover .stack-card:nth-child(1) { transform: translate(-30px, -30px) rotate(-10deg); }
+  .stack:hover .stack-card:nth-child(2) { transform: translateY(-40px); }
+  .stack:hover .stack-card:nth-child(3) { transform: translate(30px, -6px) rotate(8deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stack-card { transition: none; }
+}
