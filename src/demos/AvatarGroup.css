@@ -1,0 +1,66 @@
+.stage .avatars {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.avatars li {
+  position: relative;
+  transition: margin 300ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.avatars li + li { margin-left: -14px; }
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* lift the active avatar and give it room */
+.avatars li:is(:hover, :focus-within) {
+  z-index: 1;
+  transform: translateY(-10px) scale(1.15);
+}
+
+.avatars li:is(:hover, :focus-within) + li { margin-left: -2px; }
+
+/* neighbours lift a little */
+.avatars li:has(+ li:is(:hover, :focus-within)),
+.avatars li:is(:hover, :focus-within) + li {
+  transform: translateY(-4px);
+}
+
+.avatar-tip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #151a2d;
+  color: #fff;
+  font-size: 0.75rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 6px) scale(0.8);
+  transition: opacity 200ms, transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.avatars li:is(:hover, :focus-within) .avatar-tip {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatars li, .avatar-tip { transition: none; }
+}
