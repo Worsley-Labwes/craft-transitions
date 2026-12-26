@@ -1,0 +1,30 @@
+.organic {
+  margin: 0;
+  padding: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  /* three soft blobs over a solid base, clipped to the letters */
+  background-image:
+    radial-gradient(closest-side, #ff5c8a, transparent),
+    radial-gradient(closest-side, #12b886, transparent),
+    radial-gradient(closest-side, #8b6cff, transparent),
+    linear-gradient(#4a5270, #4a5270);
+  background-size: 45% 220%, 60% 260%, 35% 180%, 100% 100%;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: organic-drift 5s ease-in-out infinite alternate;
+}
+
+/* each blob takes its own path, so the pattern never looks mechanical */
+@keyframes organic-drift {
+  0%   { background-position: 0% 20%, 100% 80%, 40% 0%, 0 0; }
+  35%  { background-position: 55% 90%, 70% 10%, 0% 60%, 0 0; }
+  70%  { background-position: 100% 30%, 15% 50%, 80% 100%, 0 0; }
+  100% { background-position: 70% 70%, 0% 0%, 100% 30%, 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .organic { animation: none; }
+}
