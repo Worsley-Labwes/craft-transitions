@@ -11,6 +11,7 @@ import CardStack from "./CardStack";
 import ErrorShake from "./ErrorShake";
 import InputDissolve from "./InputDissolve";
 import SkeletonReveal from "./SkeletonReveal";
+import TextReveal from "./TextReveal";
 
 export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "3D tilt", Demo: Tilt3D },
@@ -25,4 +26,5 @@ export const demos: { name: string; Demo: ComponentType }[] = [
   { name: "Error state shake", Demo: ErrorShake },
   { name: "Input clear with dissolve", Demo: InputDissolve },
   { name: "Skeleton loader and reveal", Demo: SkeletonReveal },
+  { name: "Text reveal", Demo: TextReveal },
 ];
